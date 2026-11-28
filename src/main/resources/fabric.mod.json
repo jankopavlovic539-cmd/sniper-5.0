@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sniper",
+  "version": "${version}",
+  "name": "Sniper",
+  "description": "Auction house flipper: buys items below your price and relists them higher.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.sniper.SniperMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
